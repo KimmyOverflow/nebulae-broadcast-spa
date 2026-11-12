@@ -1,8 +1,8 @@
-import type { CSSProperties } from 'react'
+import type { ComponentPropsWithoutRef, CSSProperties } from 'react'
 import '../../../global.css'
 import type { PopoverPlacement } from '.'
 
-export interface PopoverBubbleProps {
+export interface PopoverBubbleProps extends ComponentPropsWithoutRef<'div'> {
     bubbleColor?: CSSProperties['color'],
     placement?: PopoverPlacement,
     arrowOffset?: number,
@@ -13,7 +13,9 @@ export const PopoverBubble: React.FC<PopoverBubbleProps> = ({
     bubbleColor = 'white',
     placement = 'top',
     arrowOffset = 0,
-    children
+    children,
+    style,
+    ...divProps
 }: PopoverBubbleProps) => {
     let containerStyle: React.CSSProperties = {}
     let svgStyle: React.CSSProperties = {}
@@ -50,26 +52,30 @@ export const PopoverBubble: React.FC<PopoverBubbleProps> = ({
     switch(placement) {
         case 'top_start':
         case 'bottom_start':
-            svgStyle.marginLeft = `${-8 + arrowOffset}px`
+            svgStyle.marginLeft = `min(calc(50% - 8px), ${-8 + arrowOffset}px)`
             break
         case 'top_end':
         case 'bottom_end':
-            svgStyle.marginRight = `${-8 + arrowOffset}px`
+            svgStyle.marginRight = `min(calc(50% - 8px), ${-8 + arrowOffset}px)`
             break
         case 'left_start':
         case 'right_start':
-            svgStyle.marginTop = `${-8 + arrowOffset}px`
+            svgStyle.marginTop = `min(calc(50% - 8px), ${-8 + arrowOffset}px)`
             break
         case 'left_end':
         case 'right_end':
-            svgStyle.marginBottom = `${-8 + arrowOffset}px`
+            svgStyle.marginBottom = `min(calc(50% - 8px), ${-8 + arrowOffset}px)`
             break
         default:
             break
     }
 
     return (
-        <div className='PixelyUI PixelyPopoverBubble-Container' style={containerStyle}>
+        <div
+            className='PixelyUI PixelyPopoverBubble-Container'
+            style={{ ...style, ...containerStyle }}
+            {...divProps}
+        >
             <div className='PixelyUI PixelyPopoverBubble-Content' style={{ backgroundColor: bubbleColor }}>
                 {children}
             </div>
