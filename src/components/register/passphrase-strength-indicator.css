@@ -1,0 +1,23 @@
+.register-panel__form__fields__indicator {
+    display: flex;
+    gap: 2px;
+    padding: 12px;
+    box-sizing: border-box;
+    height: 100%;
+    width: fit-content;
+    margin-left: auto;
+    cursor: default;
+    transition: .5s;
+}
+
+.register-panel__form__fields__indicator div {
+    width: 2px;
+    background-color: rgba(255, 255, 255, .33);
+    transform: scaleY(.5);
+    transition: var(--easing-emphasized-deceleration);
+}
+
+.register-panel__form__fields__indicator:hover {
+    background-color: rgba(255, 255, 255, .17);
+    transition: .1s;
+}
