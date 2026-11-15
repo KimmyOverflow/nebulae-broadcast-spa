@@ -7,7 +7,6 @@
         background-color: #EEE;
         transition: border-color .3s;
         cursor: text;
-        height: 36px;
     }
     
     .PixelyTextField:hover {
@@ -19,7 +18,7 @@
     }
     
     .PixelyTextField-Input {
-        padding: 0 9px;
+        padding: 0 10px;
         margin: auto;
         font-size: 13px;
         opacity: .75;
@@ -27,6 +26,7 @@
         border: none;
         transition: opacity .3s;
         flex-grow: 1;
+        height: 36px;
     }
     
     .PixelyTextField-Input::selection {
