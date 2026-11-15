@@ -1,12 +1,7 @@
 @layer pixely-ui {
-    .PixelyPopoverBubble-Wrapper {
-        width: fit-content;
-        height: fit-content;
-    }
-    
     .PixelyPopoverBubble-Container {
         display: flex;
-        filter: drop-shadow(0px 3px 6px rgba(0, 0, 0, .16));
+        filter: drop-shadow(0px 3px 6px rgba(0, 0, 0, .17));
     }
     
     .PixelyPopoverBubble-Content {

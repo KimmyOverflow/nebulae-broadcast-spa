@@ -24,7 +24,7 @@ export const AnchoredPopover: React.FC<AnchoredPopoverProps> = ({
     renderTarget = document.documentElement,
     placement = 'top',
     offset = 8,
-    in: inProp = false,
+    in: inProp = true,
     ...divProps
 }: AnchoredPopoverProps) => {
     const [measureTargetRef, result] = useMeasure(placement)
@@ -53,13 +53,13 @@ export const AnchoredPopover: React.FC<AnchoredPopoverProps> = ({
                         <PositionedOverlay<'div'>
                             as='div'
                             ref={r => { ref.current = r }}
-                            style={style}
                             placement={placement}
-                            pos={result?.anchorPoint ?? { x: 0, y: 0}}
+                            pos={result?.anchorPoint ?? { x: 0, y: 0 }}
                             offset={offset}
                             {...divProps}
                         >
                             <PopoverBubble
+                                style={style}
                                 bubbleColor={bubbleColor}
                                 placement={placement}
                                 arrowOffset={arrowOffset}
