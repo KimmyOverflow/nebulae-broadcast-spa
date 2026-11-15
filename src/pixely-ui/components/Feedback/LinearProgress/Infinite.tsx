@@ -4,7 +4,7 @@ import type { CSSProperties } from "react"
 export interface InfiniteLinearProgressProps {
     style?: CSSProperties,
     className?: string,
-    length: number,
+    length: CSSProperties['width'],
     color: string,
     strokeWidth: number
 }
@@ -17,7 +17,7 @@ const Infinite: React.FC<InfiniteLinearProgressProps> = ({
     strokeWidth
 }) => {
     return (
-        <div className={`PixelyUI PixelyLinearProgress-Container ${className}`} style={{height: `${strokeWidth}px`, width: `${length}px`, ...style}}>
+        <div className={`PixelyUI PixelyLinearProgress-Container ${className}`} style={{height: `${strokeWidth}px`, width: `${length}`, ...style}}>
             <div className='PixelyUI PixelyLinearProgress-DotContainer'>
                 {[0,1,2,3,4].map(index => (
                     <svg key={index} className='PixelyUI PixelyLinearProgress-Dot' xmlns="http://www.w3.org/2000/svg">

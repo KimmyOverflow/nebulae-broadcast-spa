@@ -7,8 +7,7 @@ import Determined from './Determined';
 export interface LinearProgressProps {
     /** Progress value from 0 to 100. Displaying a infinite loading bar if this leaves empty. */
     value?: number,
-    /** Length in pixel. */
-    length?: number,
+    length?: CSSProperties['width'],
     color?: string,
     /** The stroke width or the dot diameter in pixel. */
     strokeWidth?: number,
@@ -37,7 +36,7 @@ const FLEX_DIRECTION = {
 
 const LinearProgress: React.FC<LinearProgressProps> = ({
     value,
-    length = 200,
+    length = '200px',
     color = '#323232',
     strokeWidth = 4,
     strokeLinecap = 'butt',
