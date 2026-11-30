@@ -36,7 +36,7 @@ export const SuspendConfirmModal: React.FC<SuspendConfirmModalProps> = ({
                     <p><span>最近IP地址</span><span>{data.last_ip ?? '<无记录>'}</span></p>
                 </div>
                 <p style={{ textAlign: 'center', opacity: '.67' }}>令牌停用后不可恢复，<br />且将无法继续用于推流。</p>
-                <Button style={{ width: '100%' }} color='#111111' text='取消' onClick={onCancel} />
+                <Button style={{ width: '100%' }} color='#222222' text='取消' onClick={onCancel} />
                 <span style={{ cursor: isLoading ? 'not-allowed' : undefined, width: '100%' }}>
                     <Button
                         style={{
