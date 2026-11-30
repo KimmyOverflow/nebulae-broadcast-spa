@@ -1,0 +1,44 @@
+.register-claiming {
+    position: relative;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    padding: 56px;
+    justify-content: space-between;
+    width: 560px;
+    height: 100%;
+}
+
+.register-claiming__title h2 {
+    opacity: .33;
+    font-weight: 400;
+    margin: 0;
+}
+
+.register-claiming__title h1 {
+    font-weight: 400;
+    margin: 0;
+}
+
+.register-claiming__fields {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-right: 48px;
+}
+
+.register-claiming__fields p {
+    opacity: .33;
+    margin-bottom: 12px;
+}
+
+.register-claiming__submit {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.register-claiming__submit span {
+    color: #ff4040;
+    animation: register-panel-message-fade-in .5s;
+}

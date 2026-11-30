@@ -11,40 +11,22 @@
     height: 560px;
 }
 
-.register-panel__form {
-    position: relative;
-    box-sizing: border-box;
+.register-panel__main {
     display: flex;
     flex-direction: column;
-    padding: 56px;
-    justify-content: space-between;
-    width: 560px;
 }
 
-.register-panel__form__title h2 {
-    opacity: .33;
-    font-weight: 400;
-    margin: 0;
+.register-panel__main__content-container {
+    flex-grow: 1;
+    overflow: hidden;
 }
 
-.register-panel__form__title h1 {
-    font-weight: 400;
-    margin: 0;
+.register-panel__main__content {
+    height: 100%;
+    width: 100%;
 }
 
-.register-panel__form__fields {
-    display: flex;
-    flex-direction: column;
-    gap: 12px;
-    padding-right: 48px;
-}
-
-.register-panel__form__fields p {
-    opacity: .33;
-    margin-bottom: 12px;
-}
-
-.register-panel__form a {
+.register-panel__main a {
     line-height: 1rem;
     top: 0;
     right: 0;
@@ -61,25 +43,14 @@
     
 }
 
-.register-panel__form a:hover {
+.register-panel__main a:hover {
     opacity: 1;
     transition: .1s;
     text-decoration: underline;
 }
 
-.register-panel__form a:visited {
+.register-panel__main a:visited {
     color: white;
-}
-
-.register-panel__form__submit {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.register-panel__form__submit span {
-    color: #ff4040;
-    animation: register-panel-message-fade-in .5s;
 }
 
 .register-panel__skeleton-mask {
