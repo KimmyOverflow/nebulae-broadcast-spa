@@ -35,7 +35,7 @@ export const ModalContainer: React.FC<ModalContainerProps> = ({
         <motion.div
             className={className}
             initial={{ backgroundColor: 'rgba(0, 0, 0, 0)' }}
-            animate={ dimmed ? { backgroundColor: 'rgba(0, 0, 0, .33)' } : undefined }
+            animate={ dimmed ? { backgroundColor: 'rgba(0, 0, 0, .16)' } : undefined }
             exit={{ backgroundColor: 'rgba(0, 0, 0, 0)' }}
             ref={ref}
             onMouseDown={ev => mouseDownElRef.current = ev.target}
